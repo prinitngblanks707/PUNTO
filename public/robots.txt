@@ -1,0 +1,8 @@
+User-agent: *
+Allow: /
+Disallow: /panel
+Disallow: /admin
+Disallow: /auth
+Disallow: /tarjeta/
+Disallow: /sumar/
+Disallow: /unirse/
